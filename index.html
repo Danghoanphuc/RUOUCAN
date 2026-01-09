@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nghệ Thuật Uống Rượu Cần Tây Nguyên</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fdf6e3; /* Màu kem nhạt */
+            color: #4a3b32;
+        }
+        h1, h2, h3, .serif-font {
+            font-family: 'Merriweather', serif;
+        }
+        .pattern-bg {
+            background-image: radial-gradient(#8c3a1d 1px, transparent 1px);
+            background-size: 20px 20px;
+            opacity: 0.1;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .jar-shadow {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #a0522d;
+            border-radius: 5px;
+        }
+        .drop-cap::first-letter {
+            font-size: 3.5rem;
+            font-weight: bold;
+            float: left;
+            margin-right: 0.5rem;
+            line-height: 1;
+            color: #a0522d;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- Background Pattern -->
+    <div class="fixed inset-0 pattern-bg pointer-events-none z-0"></div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#fdf6e3]/90 backdrop-blur-md border-b border-[#d4a373] py-4">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-lucide="wine" class="text-[#a0522d] h-6 w-6"></i>
+                <span class="text-xl font-bold text-[#8c3a1d] tracking-wide">TINH HOA ĐẠI NGÀN</span>
+            </div>
+            <a href="#guide" class="bg-[#8c3a1d] text-white px-5 py-2 rounded-full hover:bg-[#6d2c14] transition duration-300 text-sm font-medium shadow-md">
+                Xem Hướng Dẫn
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 px-6 z-10">
+        <div class="container mx-auto text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-[#e6ccb2] text-[#6d2c14] text-xs font-bold uppercase tracking-widest mb-4 reveal active">Di sản Tây Nguyên</span>
+            <h1 class="text-4xl md:text-6xl font-bold text-[#3e2723] mb-6 leading-tight serif-font reveal active" style="transition-delay: 100ms;">
+                Cách Thưởng Thức <br> <span class="text-[#a0522d]">Một Ghè Rượu Cần 4 Lít</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-10 reveal active" style="transition-delay: 200ms;">
+                Không chỉ là uống rượu, đó là sự kết nối. Hãy cùng khám phá quy trình chuẩn bị và thưởng thức đúng điệu để cảm nhận trọn vẹn hương vị của núi rừng.
+            </p>
+            
+            <div class="relative w-full max-w-md mx-auto aspect-square bg-[#d4a373] rounded-full flex items-center justify-center p-8 shadow-2xl reveal active border-4 border-[#8c3a1d]" style="transition-delay: 300ms;">
+                 <!-- Abstract representation of the Jar -->
+                 <div class="absolute inset-0 rounded-full border border-dashed border-[#8c3a1d] animate-[spin_10s_linear_infinite]"></div>
+                 <div class="text-center text-white">
+                     <i data-lucide="container" class="w-32 h-32 mx-auto mb-4 opacity-90"></i>
+                     <p class="font-bold text-xl uppercase">Ghè 4 Lít</p>
+                     <p class="text-sm opacity-80">Men lá & Gạo nếp</p>
+                 </div>
+            </div>
+            
+            <div class="mt-12 animate-bounce">
+                <a href="#preparation" class="text-[#8c3a1d]">
+                    <i data-lucide="arrow-down" class="w-8 h-8 mx-auto"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Preparation Section -->
+    <section id="preparation" class="py-20 bg-white/50 relative z-10">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl font-bold text-[#3e2723] mb-4 serif-font">1. Chuẩn Bị</h2>
+                <div class="w-20 h-1 bg-[#a0522d] mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <!-- Item 1 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-[#a0522d] reveal hover:-translate-y-2 transition duration-300">
+                    <div class="w-16 h-16 bg-[#fae1dd] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="droplet" class="text-[#a0522d] w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Nước sạch</h3>
+                    <p class="text-gray-600 text-sm">
+                        Ngon nhất là dùng nước dừa tươi, hoặc nước đun sôi để nguội. Với ghè 4 lít, cần khoảng 2.5 - 3 lít nước cho lần đầu.
+                    </p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-[#a0522d] reveal hover:-translate-y-2 transition duration-300" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 bg-[#fae1dd] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="leaf" class="text-[#a0522d] w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Lá chuối / Lá dong</h3>
+                    <p class="text-gray-600 text-sm">
+                        Dùng để chèn chặt miệng ghè sau khi mở nắp, giúp rượu không bị trào bã khi đổ nước vào.
+                    </p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="p-6 bg-white rounded-xl shadow-lg border-b-4 border-[#a0522d] reveal hover:-translate-y-2 transition duration-300" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 bg-[#fae1dd] rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i data-lucide="move-diagonal" class="text-[#a0522d] w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Cần hút (3-4 cái)</h3>
+                    <p class="text-gray-600 text-sm">
+                        Rửa sạch cần tre/trúc. Dùng nước ấm dội qua lòng ống để thông bụi bẩn và đánh thức hương tre.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Step by Step Guide -->
+    <section id="guide" class="py-20 relative z-10">
+        <div class="container mx-auto px-6 max-w-4xl">
+            <div class="text-center mb-16 reveal">
+                <span class="text-[#8c3a1d] font-bold tracking-widest uppercase text-sm">Quy trình</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-[#3e2723] mt-2 serif-font">Các Bước Thực Hiện</h2>
+            </div>
+
+            <!-- Timeline -->
+            <div class="relative border-l-4 border-[#d4a373] ml-6 md:ml-10 space-y-16">
+                
+                <!-- Step 1 -->
+                <div class="relative pl-10 md:pl-16 reveal">
+                    <div class="absolute -left-3.5 top-0 bg-[#8c3a1d] w-7 h-7 rounded-full border-4 border-[#fdf6e3]"></div>
+                    <h3 class="text-2xl font-bold text-[#a0522d] mb-2 serif-font">Bước 1: Mở nắp & Vệ sinh</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-[#e6ccb2]">
+                        <p class="drop-cap text-gray-700 leading-relaxed">
+                            Bóc lớp nilon bảo vệ miệng ghè. Bạn sẽ thấy một lớp trấu hoặc lá cây đậy trên mặt. Đừng vội bỏ đi! Hãy dùng tay ấn nhẹ lớp này xuống cho chặt tay. Nếu thấy lớp trấu quá lỏng, hãy hái vài lá chuối tươi, rửa sạch, cuộn lại và chèn thêm vào miệng ghè để giữ chặt bã rượu bên dưới.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative pl-10 md:pl-16 reveal">
+                    <div class="absolute -left-3.5 top-0 bg-[#8c3a1d] w-7 h-7 rounded-full border-4 border-[#fdf6e3]"></div>
+                    <h3 class="text-2xl font-bold text-[#a0522d] mb-2 serif-font">Bước 2: Cắm cần (Quan trọng)</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-[#e6ccb2]">
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            Đây là bước quyết định rượu có chảy đều hay không.
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-600 w-5 h-5 mr-3 mt-1 flex-shrink-0"></i>
+                                <span>Cầm cần rượu, <strong>vừa xoay nhẹ vừa ấn</strong> từ từ xuyên qua lớp lá/trấu.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-600 w-5 h-5 mr-3 mt-1 flex-shrink-0"></i>
+                                <span>Cắm sâu xuống đáy ghè, sau đó <strong>rút nhẹ lên khoảng 1-2 cm</strong> để tránh đầu cần bị tì vào đáy gây tắc.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i data-lucide="check-circle" class="text-green-600 w-5 h-5 mr-3 mt-1 flex-shrink-0"></i>
+                                <span>Phân bố cần đều các hướng để người uống ngồi quây quần thoải mái.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative pl-10 md:pl-16 reveal">
+                    <div class="absolute -left-3.5 top-0 bg-[#8c3a1d] w-7 h-7 rounded-full border-4 border-[#fdf6e3]"></div>
+                    <h3 class="text-2xl font-bold text-[#a0522d] mb-2 serif-font">Bước 3: Châm nước & Đánh thức men</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-[#e6ccb2]">
+                        <p class="text-gray-700 leading-relaxed">
+                            Đổ nước (nước dừa hoặc nước lọc) <strong>từ từ</strong> vào miệng ghè. Đổ cho đến khi nước ngập mặt lá chèn miệng ghè.
+                        </p>
+                        <div class="mt-4 p-4 bg-[#fff3e0] border-l-4 border-orange-500 text-orange-900 italic text-sm">
+                            <i data-lucide="clock" class="inline w-4 h-4 mr-1"></i> <strong>Lưu ý:</strong> Sau khi đổ nước, phải đợi khoảng <strong>15 - 20 phút</strong> để nước ngấm sâu vào lớp men gạo nếp bên trong. Uống ngay rượu sẽ nhạt và chưa tiết ra chất "cốt".
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative pl-10 md:pl-16 reveal">
+                    <div class="absolute -left-3.5 top-0 bg-[#8c3a1d] w-7 h-7 rounded-full border-4 border-[#fdf6e3]"></div>
+                    <h3 class="text-2xl font-bold text-[#a0522d] mb-2 serif-font">Bước 4: Thưởng thức</h3>
+                    <div class="bg-white p-6 rounded-lg shadow-md border border-[#e6ccb2]">
+                        <p class="text-gray-700 leading-relaxed">
+                            Nước đầu tiên (nước cốt) rất đậm đà và nồng ấm. Mọi người cùng nhau vít cong cần rượu và uống.
+                        </p>
+                        <p class="mt-3 text-gray-700">
+                            Khi mực nước rút xuống miệng ghè, lại tiếp tục châm thêm nước đầy. Cứ uống vơi lại châm đầy. Ghè 4 lít có thể uống được khoảng 3-4 lần nước châm mới bắt đầu nhạt hẳn.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural Etiquette -->
+    <section class="py-20 bg-[#8c3a1d] text-[#fdf6e3] relative z-10">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-10 reveal">
+                <i data-lucide="users" class="w-16 h-16 mx-auto mb-4 opacity-80"></i>
+                <h2 class="text-3xl font-bold serif-font mb-4">Văn Hóa "Kang"</h2>
+                <p class="max-w-2xl mx-auto text-lg opacity-90">
+                    Người Tây Nguyên không uống để say, mà uống để thương nhau.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto text-left">
+                <div class="bg-black/20 p-6 rounded-lg reveal">
+                    <h4 class="font-bold text-xl mb-2 flex items-center">
+                        <i data-lucide="scale" class="mr-2"></i> Luật bằng nhau
+                    </h4>
+                    <p class="opacity-80">
+                        Chủ nhà thường dùng một ca nước (gọi là Kang) đổ lên miệng ghè. Người uống phải hút hết lượng nước đó đến khi nhìn thấy miệng ghè lộ ra. Điều này thể hiện sự công bằng và nhiệt tình.
+                    </p>
+                </div>
+                <div class="bg-black/20 p-6 rounded-lg reveal" style="transition-delay: 100ms;">
+                    <h4 class="font-bold text-xl mb-2 flex items-center">
+                        <i data-lucide="heart-handshake" class="mr-2"></i> Không được rút cần
+                    </h4>
+                    <p class="opacity-80">
+                        Tuyệt đối không tự ý rút cần ra hoặc đổi vị trí cần khi đang uống. Đó là hành động thiếu tôn trọng thần linh và chủ nhà. Tay phải luôn cầm cần, tay trái có thể đặt lên vai bạn bè.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action / Footer -->
+    <footer class="bg-[#2d1b15] py-12 text-center text-[#9ca3af] border-t border-[#8c3a1d] relative z-10">
+        <div class="container mx-auto px-6">
+            <h3 class="text-2xl text-white font-bold mb-6 serif-font">Sẵn sàng cho cuộc vui chưa?</h3>
+            <p class="mb-8">Rượu ngon phải có bạn hiền. Chúc bạn có một trải nghiệm Rượu Cần tuyệt vời!</p>
+            
+            <button onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="bg-[#a0522d] hover:bg-[#8c3a1d] text-white px-8 py-3 rounded-full font-bold transition duration-300 flex items-center mx-auto">
+                <i data-lucide="arrow-up" class="mr-2 w-4 h-4"></i> Quay lại đầu trang
+            </button>
+            
+            <div class="mt-12 text-sm">
+                &copy; 2024 HuongDanRuouCan. Thiết kế cho người yêu văn hóa Tây Nguyên.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 150;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        reveal();
+    </script>
+</body>
+</html>
